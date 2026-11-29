@@ -1,0 +1,6 @@
+# Local Supabase config (placeholder id - not a real project).
+# Deploy with: supabase functions deploy analyze --project-ref <your-project-ref> --no-verify-jwt
+project_id = "scamshield-ai"
+
+[functions.analyze]
+verify_jwt = false
