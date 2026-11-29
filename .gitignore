@@ -1,0 +1,29 @@
+# Dependencies / build output
+node_modules
+dist
+dist-ssr
+coverage
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Env files (keep the example only)
+.env
+.env.*
+!.env.example
+*.local
+
+# Vercel / Supabase local state
+.vercel
+supabase/.temp
+supabase/.env
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.sw?
