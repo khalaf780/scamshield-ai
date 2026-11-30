@@ -1,4 +1,4 @@
-# ScamShield AI
+﻿# ScamShield AI
 
 **Scam & phishing detector for messages, URLs and screenshots – a transparent rule-based engine that runs 100 % in your browser, with an optional server-side AI mode.**
 
@@ -6,7 +6,7 @@
 
 **Status:** working prototype / educational project. Detection is heuristic – it is **not** a guarantee that something is safe.
 
-**Live demo:** DEMO_URL_PLACEHOLDER *(the hosted demo runs in offline "demo mode": no keys, no network calls for analysis)*
+**Live demo:** https://khalaf780.github.io/scamshield-ai/ *(the hosted demo runs in offline "demo mode": no keys, no network calls for analysis)*
 
 ## Screenshots
 
@@ -127,3 +127,4 @@ MIT – see [LICENSE](LICENSE).
 ## Author
 
 **Mahmoud Ahmed Khalaf** – [LinkedIn](https://www.linkedin.com/in/mahmoudakhalaf)
+
